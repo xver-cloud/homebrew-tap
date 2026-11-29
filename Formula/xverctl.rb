@@ -5,13 +5,13 @@
 class Xverctl < Formula
   desc "Command-line tool of XVer Cloud"
   homepage "https://xver.cloud"
-  version "1.1.0"
+  version "1.1.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/xver-cloud/xverctl/releases/download/v1.1.0/xverctl_1.1.0_darwin_amd64.tar.gz"
-      sha256 "c546b844de7b623ee5367e43bd56da13e83fe0eaffd506e8fe01480b378f239b"
+      url "https://github.com/xver-cloud/xverctl/releases/download/v1.1.1/xverctl_1.1.1_darwin_amd64.tar.gz"
+      sha256 "23fadc57033504bfde20cf423a296ba9ed9d5f47006fe6601de245a4b5b56866"
 
       def install
         bin.install "xverctl"
@@ -21,8 +21,8 @@ class Xverctl < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/xver-cloud/xverctl/releases/download/v1.1.0/xverctl_1.1.0_darwin_arm64.tar.gz"
-      sha256 "83929f7d849a23db0f33d32b869e6c9594a3b2bc89e1b3bb491fd730d0ccca7e"
+      url "https://github.com/xver-cloud/xverctl/releases/download/v1.1.1/xverctl_1.1.1_darwin_arm64.tar.gz"
+      sha256 "619e8ff23519bb888eaf3b9cdfebb918856716b7796ab4c19fe229045d540f6e"
 
       def install
         bin.install "xverctl"
@@ -35,8 +35,8 @@ class Xverctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/xver-cloud/xverctl/releases/download/v1.1.0/xverctl_1.1.0_linux_amd64.tar.gz"
-      sha256 "dba2366ad175c27bd16fe99290a82d4d08c8f3984d67c9e66492e0cccbbcea3a"
+      url "https://github.com/xver-cloud/xverctl/releases/download/v1.1.1/xverctl_1.1.1_linux_amd64.tar.gz"
+      sha256 "592c9bdf4402d639f31321b47f2f413948707978ecc8f6317699569719f96400"
       def install
         bin.install "xverctl"
         bash_completion.install "completions/xverctl.bash" => "xverctl"
@@ -45,8 +45,8 @@ class Xverctl < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/xver-cloud/xverctl/releases/download/v1.1.0/xverctl_1.1.0_linux_arm64.tar.gz"
-      sha256 "f0dddab083cfe5ed6a59e081abf07579b59254a89f07f59f4da11c2ea119e07b"
+      url "https://github.com/xver-cloud/xverctl/releases/download/v1.1.1/xverctl_1.1.1_linux_arm64.tar.gz"
+      sha256 "6533030dfde8e303bb6f1b9655c20fd769afd159e52f5bd2b9ef37b7521b6aad"
       def install
         bin.install "xverctl"
         bash_completion.install "completions/xverctl.bash" => "xverctl"
